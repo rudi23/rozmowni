@@ -33,7 +33,7 @@
     "@react-email/render": "1.4.0",
     "bootstrap": "5.3.9",
     "classnames": "2.5.1",
-    "next": "15.5.29",
+    "next": "16.5.0",
     "nodemailer": "7.0.12",
     "posthog-js": "^1.433.4",
     "posthog-node": "5.68.2",
